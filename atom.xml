@@ -10,7 +10,65 @@
   <rights>All rights reserved 2026, 星球小捕手</rights>
   <subtitle>用数据讲述地球变化，用地图发现世界的温度</subtitle>
   <title>星球小捕手</title>
-  <updated>2026-11-09T19:50:37.912Z</updated>
+  <updated>2026-12-02T09:18:44.791Z</updated>
+  <entry>
+    <author>
+      <name>星球小捕手</name>
+    </author>
+    <category term="海平面模拟" scheme="https://blog.planetgis.cn/categories/%E6%B5%B7%E5%B9%B3%E9%9D%A2%E6%A8%A1%E6%8B%9F/"/>
+    <category term="博客" scheme="https://blog.planetgis.cn/tags/%E5%8D%9A%E5%AE%A2/"/>
+    <category term="地理科普" scheme="https://blog.planetgis.cn/tags/%E5%9C%B0%E7%90%86%E7%A7%91%E6%99%AE/"/>
+    <category term="海平面模拟" scheme="https://blog.planetgis.cn/tags/%E6%B5%B7%E5%B9%B3%E9%9D%A2%E6%A8%A1%E6%8B%9F/"/>
+    <category term="荷兰" scheme="https://blog.planetgis.cn/tags/%E8%8D%B7%E5%85%B0/"/>
+    <id>https://blog.planetgis.cn/archives/9a0dd22.html</id>
+    <link href="https://blog.planetgis.cn/archives/9a0dd22.html"/>
+    <published>2026-12-02T09:18:44.791Z</published>
+    <summary>
+      <![CDATA[<p>仔细观察会发现，<strong>全球各国很多大城市都集中在沿海地区</strong>，但这是为什么呢？无非是这么几个原因：交通便利、气候适宜，以及这些前提条件带来的经济正向增长。</p>
+<p><img src="https://blogphoto.planetgis.cn]]>
+    </summary>
+    <title>荷兰这个沿海国家，会被海水吞没而消失吗？</title>
+    <updated>2026-12-02T09:18:44.791Z</updated>
+  </entry>
+  <entry>
+    <author>
+      <name>星球小捕手</name>
+    </author>
+    <category term="地理科普" scheme="https://blog.planetgis.cn/categories/%E5%9C%B0%E7%90%86%E7%A7%91%E6%99%AE/"/>
+    <category term="博客" scheme="https://blog.planetgis.cn/tags/%E5%8D%9A%E5%AE%A2/"/>
+    <category term="地理科普" scheme="https://blog.planetgis.cn/tags/%E5%9C%B0%E7%90%86%E7%A7%91%E6%99%AE/"/>
+    <category term="金矿" scheme="https://blog.planetgis.cn/tags/%E9%87%91%E7%9F%BF/"/>
+    <id>https://blog.planetgis.cn/archives/b2584147.html</id>
+    <link href="https://blog.planetgis.cn/archives/b2584147.html"/>
+    <published>2026-11-12T12:12:35.000Z</published>
+    <summary>
+      <![CDATA[<p>2024年，中国矿产金377.24吨，连续18年<strong>全球第一</strong>；黄金消费985.31吨，连续12年<strong>全球第一</strong>。产的没有用的多，缺口靠进口和回收补。</p>
+<p>我把《中国黄金年鉴2025》里产金县（市）的数据拉出]]>
+    </summary>
+    <title>中国的金矿，为什么全挤在这几个县？</title>
+    <updated>2026-11-12T12:12:35.000Z</updated>
+  </entry>
+  <entry>
+    <author>
+      <name>星球小捕手</name>
+    </author>
+    <category term="地理科普" scheme="https://blog.planetgis.cn/categories/%E5%9C%B0%E7%90%86%E7%A7%91%E6%99%AE/"/>
+    <category term="博客" scheme="https://blog.planetgis.cn/tags/%E5%8D%9A%E5%AE%A2/"/>
+    <category term="地理科普" scheme="https://blog.planetgis.cn/tags/%E5%9C%B0%E7%90%86%E7%A7%91%E6%99%AE/"/>
+    <category term="广东" scheme="https://blog.planetgis.cn/tags/%E5%B9%BF%E4%B8%9C/"/>
+    <category term="深圳" scheme="https://blog.planetgis.cn/tags/%E6%B7%B1%E5%9C%B3/"/>
+    <id>https://blog.planetgis.cn/archives/54b88028.html</id>
+    <link href="https://blog.planetgis.cn/archives/54b88028.html"/>
+    <published>2026-11-12T12:09:08.000Z</published>
+    <summary>
+      <![CDATA[<blockquote>
+<p><strong>同一座深圳，折叠在不同的窗户里。</strong></p>
+</blockquote>
+<h1 id="你下火车的第一站，往往是一间握手楼"><a href="#你下火车的第一站，往往是一间握手楼" class="headerlin]]>
+    </summary>
+    <title>深圳城中村：有人把它当跳板，有人被困在里面，有人靠它财务自由</title>
+    <updated>2026-11-12T12:09:08.000Z</updated>
+  </entry>
   <entry>
     <author>
       <name>星球小捕手</name>
@@ -267,51 +325,5 @@
     <summary>广东为什么拼命往海里要地？ 广东，中国经济第一省，GDP 连续三十多年压着江苏、山东，可它同时也是全中国&quot;最缺地&quot;的省份之一。 珠江三角洲撑起了广东八成的家当，但广东的山，比你想的多得多。</summary>
     <title>广东为什么总想填海？别的省份开荒，它直接填海造陆</title>
     <updated>2026-09-13T02:25:24.000Z</updated>
-  </entry>
-  <entry>
-    <author>
-      <name>星球小捕手</name>
-    </author>
-    <category term="海平面模拟" scheme="https://blog.planetgis.cn/categories/%E6%B5%B7%E5%B9%B3%E9%9D%A2%E6%A8%A1%E6%8B%9F/"/>
-    <category term="中国" scheme="https://blog.planetgis.cn/tags/%E4%B8%AD%E5%9B%BD/"/>
-    <category term="日本" scheme="https://blog.planetgis.cn/tags/%E6%97%A5%E6%9C%AC/"/>
-    <category term="海平面模拟" scheme="https://blog.planetgis.cn/tags/%E6%B5%B7%E5%B9%B3%E9%9D%A2%E6%A8%A1%E6%8B%9F/"/>
-    <category term="韩国" scheme="https://blog.planetgis.cn/tags/%E9%9F%A9%E5%9B%BD/"/>
-    <category term="东海" scheme="https://blog.planetgis.cn/tags/%E4%B8%9C%E6%B5%B7/"/>
-    <id>https://blog.planetgis.cn/archives/84e85471.html</id>
-    <link href="https://blog.planetgis.cn/archives/84e85471.html"/>
-    <published>2026-09-11T06:26:46.000Z</published>
-    <summary>之前写过一个海平面模拟的系列，广受好评。但是每一篇文章只是集中在某个区域。有人叫我可以将中国、日本放在一起进行模拟。所以就有了本篇文章。 但是本次海平面模拟不是上升，而是下降。</summary>
-    <title>如果海平面下降，东亚会出现一片“新大陆”吗？</title>
-    <updated>2026-09-11T06:26:46.000Z</updated>
-  </entry>
-  <entry>
-    <author>
-      <name>星球小捕手</name>
-    </author>
-    <category term="地理科普" scheme="https://blog.planetgis.cn/categories/%E5%9C%B0%E7%90%86%E7%A7%91%E6%99%AE/"/>
-    <category term="地理科普" scheme="https://blog.planetgis.cn/tags/%E5%9C%B0%E7%90%86%E7%A7%91%E6%99%AE/"/>
-    <category term="贵州" scheme="https://blog.planetgis.cn/tags/%E8%B4%B5%E5%B7%9E/"/>
-    <id>https://blog.planetgis.cn/archives/a35d2730.html</id>
-    <link href="https://blog.planetgis.cn/archives/a35d2730.html"/>
-    <published>2026-09-11T06:24:00.000Z</published>
-    <summary>你有没有想过，一个小区能装下多少人？ 北京天通苑，号称亚洲最大社区，住着约70万人——那是横跨十几个行政村、几十个小区拼出来的。</summary>
-    <title>一个小区住下42万人：贵阳花果园，到底是神盘还是怪物？</title>
-    <updated>2026-09-11T06:24:00.000Z</updated>
-  </entry>
-  <entry>
-    <author>
-      <name>星球小捕手</name>
-    </author>
-    <category term="历史地理" scheme="https://blog.planetgis.cn/categories/%E5%8E%86%E5%8F%B2%E5%9C%B0%E7%90%86/"/>
-    <category term="历史地理" scheme="https://blog.planetgis.cn/tags/%E5%8E%86%E5%8F%B2%E5%9C%B0%E7%90%86/"/>
-    <category term="江西" scheme="https://blog.planetgis.cn/tags/%E6%B1%9F%E8%A5%BF/"/>
-    <category term="姓氏" scheme="https://blog.planetgis.cn/tags/%E5%A7%93%E6%B0%8F/"/>
-    <id>https://blog.planetgis.cn/archives/43616509.html</id>
-    <link href="https://blog.planetgis.cn/archives/43616509.html"/>
-    <published>2026-09-09T05:53:06.000Z</published>
-    <summary>&quot;你是哪里人？&quot;这句话在中国，答案往往比身份证复杂。湖南人自称&quot;江西老表&quot;，湖北人的族谱写着&quot;饶州瓦屑坝&quot;，四川人往上翻到&quot;湖广填四川&quot;，再往前捋，还是江西。</summary>
-    <title>为什么半个中国的人，都能在江西找到祖宗？</title>
-    <updated>2026-09-09T05:53:06.000Z</updated>
   </entry>
 </feed>
