@@ -10,7 +10,65 @@
   <rights>All rights reserved 2026, 星球小捕手</rights>
   <subtitle>用数据讲述地球变化，用地图发现世界的温度</subtitle>
   <title>星球小捕手</title>
-  <updated>2026-11-12T12:16:10.678Z</updated>
+  <updated>2026-12-07T16:12:40.000Z</updated>
+  <entry>
+    <author>
+      <name>星球小捕手</name>
+    </author>
+    <category term="地理科普" scheme="https://blog.planetgis.cn/categories/%E5%9C%B0%E7%90%86%E7%A7%91%E6%99%AE/"/>
+    <category term="博客" scheme="https://blog.planetgis.cn/tags/%E5%8D%9A%E5%AE%A2/"/>
+    <category term="地理科普" scheme="https://blog.planetgis.cn/tags/%E5%9C%B0%E7%90%86%E7%A7%91%E6%99%AE/"/>
+    <category term="厄尔尼诺" scheme="https://blog.planetgis.cn/tags/%E5%8E%84%E5%B0%94%E5%B0%BC%E8%AF%BA/"/>
+    <id>https://blog.planetgis.cn/archives/5b0f0fbc.html</id>
+    <link href="https://blog.planetgis.cn/archives/5b0f0fbc.html"/>
+    <published>2026-12-07T16:12:40.000Z</published>
+    <summary>
+      <![CDATA[<h1 id="一、倒计时的怪物"><a href="#一、倒计时的怪物" class="headerlink" title="一、倒计时的怪物"></a>一、倒计时的怪物</h1><p>2026 年 12 月，地球可能迎来有记录以来最强的厄尔尼诺。</p>
+<p>不是”可能稍微]]>
+    </summary>
+    <title>厄尔尼诺不是天灾，它是放大器</title>
+    <updated>2026-12-07T16:12:40.000Z</updated>
+  </entry>
+  <entry>
+    <author>
+      <name>星球小捕手</name>
+    </author>
+    <category term="地理科普" scheme="https://blog.planetgis.cn/categories/%E5%9C%B0%E7%90%86%E7%A7%91%E6%99%AE/"/>
+    <category term="中国" scheme="https://blog.planetgis.cn/tags/%E4%B8%AD%E5%9B%BD/"/>
+    <category term="博客" scheme="https://blog.planetgis.cn/tags/%E5%8D%9A%E5%AE%A2/"/>
+    <category term="地理科普" scheme="https://blog.planetgis.cn/tags/%E5%9C%B0%E7%90%86%E7%A7%91%E6%99%AE/"/>
+    <category term="台湾" scheme="https://blog.planetgis.cn/tags/%E5%8F%B0%E6%B9%BE/"/>
+    <id>https://blog.planetgis.cn/archives/ecdba40e.html</id>
+    <link href="https://blog.planetgis.cn/archives/ecdba40e.html"/>
+    <published>2026-12-07T16:09:38.000Z</published>
+    <summary>
+      <![CDATA[<p>打开中国台湾北部的地图，你会看到两个名字差不多的地方：<strong>台北和新北</strong>。很多人想当然地以为，它们是市中心和郊区的关系，台北是核心，新北是外围。也有人以为，新北就是”台北北边”的意思。</p>
+<p><img src="https://blogph]]>
+    </summary>
+    <title>台北是台湾省最大城市？大错特错！</title>
+    <updated>2026-12-07T16:09:38.000Z</updated>
+  </entry>
+  <entry>
+    <author>
+      <name>星球小捕手</name>
+    </author>
+    <category term="地理科普" scheme="https://blog.planetgis.cn/categories/%E5%9C%B0%E7%90%86%E7%A7%91%E6%99%AE/"/>
+    <category term="中国" scheme="https://blog.planetgis.cn/tags/%E4%B8%AD%E5%9B%BD/"/>
+    <category term="博客" scheme="https://blog.planetgis.cn/tags/%E5%8D%9A%E5%AE%A2/"/>
+    <category term="地理科普" scheme="https://blog.planetgis.cn/tags/%E5%9C%B0%E7%90%86%E7%A7%91%E6%99%AE/"/>
+    <category term="广东" scheme="https://blog.planetgis.cn/tags/%E5%B9%BF%E4%B8%9C/"/>
+    <category term="澳门" scheme="https://blog.planetgis.cn/tags/%E6%BE%B3%E9%97%A8/"/>
+    <category term="珠海" scheme="https://blog.planetgis.cn/tags/%E7%8F%A0%E6%B5%B7/"/>
+    <id>https://blog.planetgis.cn/archives/e13f7c9d.html</id>
+    <link href="https://blog.planetgis.cn/archives/e13f7c9d.html"/>
+    <published>2026-12-07T16:03:25.000Z</published>
+    <summary>
+      <![CDATA[<p><img src="https://blogphoto.planetgis.cn/PicGo/2026-12-08-4b607718384a874986dcecee677c3d7f-sz_469294.jpeg" alt="拱北口岸"></p>
+<p>每天清晨六点，<str]]>
+    </summary>
+    <title>珠海与澳门：一条关闸，能否拼成一座城？</title>
+    <updated>2026-12-07T16:03:25.000Z</updated>
+  </entry>
   <entry>
     <author>
       <name>星球小捕手</name>
@@ -282,48 +340,5 @@
     <summary>你有没有算过一笔账： 一个程序员在北京，月薪2万，扣完房租、社保、吃饭，月底能剩3000块就算自律。 ▲北京夜景 同样一个程序员，拿着北京的工资，搬到大理，房租从6000降到1500，吃饭从外卖变成了…</summary>
     <title>地理套利：世界上最古老的作弊码</title>
     <updated>2026-09-16T16:07:48.000Z</updated>
-  </entry>
-  <entry>
-    <author>
-      <name>星球小捕手</name>
-    </author>
-    <category term="历史地理" scheme="https://blog.planetgis.cn/categories/%E5%8E%86%E5%8F%B2%E5%9C%B0%E7%90%86/"/>
-    <id>https://blog.planetgis.cn/archives/cbdcd02b.html</id>
-    <link href="https://blog.planetgis.cn/archives/cbdcd02b.html"/>
-    <published>2026-09-14T07:49:56.697Z</published>
-    <summary>如果你在海南西部走一圈，会撞见一个奇怪的现象：村里大半人姓符。儋州、东方、昌江、白沙，这四个市县的第一大姓，清一色是&quot;符&quot;；文昌、琼海一带，符姓也是数一数二的大族。</summary>
-    <title>全国都少见的“符”姓，为什么在海南成了大姓？</title>
-    <updated>2026-09-14T07:49:56.697Z</updated>
-  </entry>
-  <entry>
-    <author>
-      <name>星球小捕手</name>
-    </author>
-    <category term="海平面模拟" scheme="https://blog.planetgis.cn/categories/%E6%B5%B7%E5%B9%B3%E9%9D%A2%E6%A8%A1%E6%8B%9F/"/>
-    <category term="中国" scheme="https://blog.planetgis.cn/tags/%E4%B8%AD%E5%9B%BD/"/>
-    <category term="日本" scheme="https://blog.planetgis.cn/tags/%E6%97%A5%E6%9C%AC/"/>
-    <category term="海平面模拟" scheme="https://blog.planetgis.cn/tags/%E6%B5%B7%E5%B9%B3%E9%9D%A2%E6%A8%A1%E6%8B%9F/"/>
-    <category term="韩国" scheme="https://blog.planetgis.cn/tags/%E9%9F%A9%E5%9B%BD/"/>
-    <category term="东海" scheme="https://blog.planetgis.cn/tags/%E4%B8%9C%E6%B5%B7/"/>
-    <id>https://blog.planetgis.cn/archives/66008790.html</id>
-    <link href="https://blog.planetgis.cn/archives/66008790.html"/>
-    <published>2026-09-13T02:25:34.000Z</published>
-    <summary>日本作为一个岛国，当海平面上升时，在大家直觉里日本应该最先被淹没。但现实果真如此吗？ 01 一个反直觉的问题 提到海平面上升，很多人脑海里第一个画面是：岛国日本被海水吞没。 这很合理。</summary>
-    <title>如果海平面上升300米，中国和日本谁会先“消失”？</title>
-    <updated>2026-09-13T02:25:34.000Z</updated>
-  </entry>
-  <entry>
-    <author>
-      <name>星球小捕手</name>
-    </author>
-    <category term="地理科普" scheme="https://blog.planetgis.cn/categories/%E5%9C%B0%E7%90%86%E7%A7%91%E6%99%AE/"/>
-    <category term="地理科普" scheme="https://blog.planetgis.cn/tags/%E5%9C%B0%E7%90%86%E7%A7%91%E6%99%AE/"/>
-    <category term="广东" scheme="https://blog.planetgis.cn/tags/%E5%B9%BF%E4%B8%9C/"/>
-    <id>https://blog.planetgis.cn/archives/bc2c7c0f.html</id>
-    <link href="https://blog.planetgis.cn/archives/bc2c7c0f.html"/>
-    <published>2026-09-13T02:25:24.000Z</published>
-    <summary>广东为什么拼命往海里要地？ 广东，中国经济第一省，GDP 连续三十多年压着江苏、山东，可它同时也是全中国&quot;最缺地&quot;的省份之一。 珠江三角洲撑起了广东八成的家当，但广东的山，比你想的多得多。</summary>
-    <title>广东为什么总想填海？别的省份开荒，它直接填海造陆</title>
-    <updated>2026-09-13T02:25:24.000Z</updated>
   </entry>
 </feed>
