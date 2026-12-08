@@ -22295,7 +22295,7 @@
     <span class="wx-follow-card__badge"><i></i>WECHAT OFFICIAL ACCOUNT</span>
     <div class="wx-follow-card__title">那山那海那座城<small>公众号</small></div>
     <p class="wx-follow-card__desc">每周更新地理与 AI 交叉领域的深度长文——用地图讲清世界正在发生的变化。扫码关注，第一时间收到新文章。</p>
-    <div class="wx-follow-card__meta"><span class="wx-follow-card__chip">已更新 <b>291</b> 篇</span><span class="wx-follow-card__chip">地理 · GIS · AI</span><span class="wx-follow-card__chip">每周至少 1 更</span></div>
+    <div class="wx-follow-card__meta"><span class="wx-follow-card__chip">已更新 <b>292</b> 篇</span><span class="wx-follow-card__chip">地理 · GIS · AI</span><span class="wx-follow-card__chip">每周至少 1 更</span></div>
   </div>
   <div class="wx-follow-card__qr">
     <div class="wx-follow-card__qrbox" role="button" tabindex="0" aria-label="点击放大二维码">
@@ -22353,7 +22353,7 @@
     <span class="wx-follow-card__badge"><i></i>WECHAT OFFICIAL ACCOUNT</span>
     <div class="wx-follow-card__title">那山那海那座城<small>公众号</small></div>
     <p class="wx-follow-card__desc">每周更新地理与 AI 交叉领域的深度长文——用地图讲清世界正在发生的变化。扫码关注，第一时间收到新文章。</p>
-    <div class="wx-follow-card__meta"><span class="wx-follow-card__chip">已更新 <b>291</b> 篇</span><span class="wx-follow-card__chip">地理 · GIS · AI</span><span class="wx-follow-card__chip">每周至少 1 更</span></div>
+    <div class="wx-follow-card__meta"><span class="wx-follow-card__chip">已更新 <b>292</b> 篇</span><span class="wx-follow-card__chip">地理 · GIS · AI</span><span class="wx-follow-card__chip">每周至少 1 更</span></div>
   </div>
   <div class="wx-follow-card__qr">
     <div class="wx-follow-card__qrbox" role="button" tabindex="0" aria-label="点击放大二维码">
@@ -22413,7 +22413,7 @@
     <span class="wx-follow-card__badge"><i></i>WECHAT OFFICIAL ACCOUNT</span>
     <div class="wx-follow-card__title">那山那海那座城<small>公众号</small></div>
     <p class="wx-follow-card__desc">每周更新地理与 AI 交叉领域的深度长文——用地图讲清世界正在发生的变化。扫码关注，第一时间收到新文章。</p>
-    <div class="wx-follow-card__meta"><span class="wx-follow-card__chip">已更新 <b>291</b> 篇</span><span class="wx-follow-card__chip">地理 · GIS · AI</span><span class="wx-follow-card__chip">每周至少 1 更</span></div>
+    <div class="wx-follow-card__meta"><span class="wx-follow-card__chip">已更新 <b>292</b> 篇</span><span class="wx-follow-card__chip">地理 · GIS · AI</span><span class="wx-follow-card__chip">每周至少 1 更</span></div>
   </div>
   <div class="wx-follow-card__qr">
     <div class="wx-follow-card__qrbox" role="button" tabindex="0" aria-label="点击放大二维码">
@@ -22435,6 +22435,81 @@
         <tag>广东</tag>
         <tag>澳门</tag>
         <tag>珠海</tag>
+      </tags>
+  </entry>
+  <entry>
+    <title>印度恒河为什么没有航运能力？</title>
+    <url>/archives/31873734.html</url>
+    <content><![CDATA[<p><img src="https://blogphoto.planetgis.cn/PicGo/2026-12-09-de0be080ec3472ff61e34358cbea37d4-sz_223681.jpeg" alt="恒河"></p>
+<h1 id="一、河流条约"><a href="#一、河流条约" class="headerlink" title="一、河流条约"></a>一、河流条约</h1><p>2026 年 12 月 12 日，一份管了 30 年的条约到期。这张条约中，不分钱，也不分地，分的是恒河旱季的水。</p>
+<p>1996 年印孟签约，按每 10 天一期分配 1 到 5 月流量。条约不自动延期，续约未定。这 5 个月，恰好是恒河最瘦的时候。</p>
+<p>趁两国重新谈水，问个更根本的问题：<strong>2580 公里长、105 万平方公里流域的大河，为什么几乎跑不了货船？</strong></p>
+<p><img src="https://blogphoto.planetgis.cn/PicGo/2026-12-09-dcd1ab255856e03d535c8ee42580a40e-sz_508422.jpeg" alt="恒河"></p>
+<h1 id="二、差了三十倍"><a href="#二、差了三十倍" class="headerlink" title="二、差了三十倍"></a>二、差了三十倍</h1><blockquote>
+<p>水利部资料：恒河年径流量 5500 亿立方米，安拉阿巴德以下可通航。</p>
+</blockquote>
+<p>印度政府 2025 年 12 月答复议会：2024—25 财年全国国家水道货运 1.46 亿吨，只占全国货运约 2%。同年长江干线港口吞吐量超 42 亿吨，<strong>连续二十多年世界第一</strong>。</p>
+<p><img src="https://blogphoto.planetgis.cn/PicGo/2026-12-09-8d362068aee71657952fe2d517eb397b-sz_319299.jpeg" alt="恒河"></p>
+<p>差距近三十倍，两条河的水量只差不到一倍。</p>
+<p>航运要的不是年径流量，是全年最浅那天还剩多深。</p>
+<h1 id="三、水量够，水不稳"><a href="#三、水量够，水不稳" class="headerlink" title="三、水量够，水不稳"></a>三、水量够，水不稳</h1><blockquote>
+<p><strong>流量高度季节性，旱雨季水位垂直变幅可达 10 米。</strong></p>
+</blockquote>
+<p>三层楼的水位差，一年涨落一遍。八成降水压在 6 到 9 月，剩下八个月水面收缩、沙洲露出。</p>
+<p><img src="https://blogphoto.planetgis.cn/PicGo/2026-12-09-75cae595dd623bb15b9eb8b0ea3c0bcf-sz_234422.jpeg" alt="恒河"></p>
+<p>国家水道一号的目标水深是，上游段 1.2 至 1.5 米，最深段也只有 3 米。相比之下，长江南京以下 12.5 米，5 万吨级海轮直达。</p>
+<p>可哪怕是这样，水还被分走了：全流域灌溉 1721 万公顷，上游坝闸多无船闸，河道被切成互不相通的浅水段。</p>
+<h1 id="四、河是一块会走的沙地"><a href="#四、河是一块会走的沙地" class="headerlink" title="四、河是一块会走的沙地"></a>四、河是一块会走的沙地</h1><p><img src="https://blogphoto.planetgis.cn/PicGo/2026-12-09-10b11da317da20a8455ed0fcf4ad055c-sz_216559.jpeg" alt="恒河"></p>
+<p>恒河平原坡降极缓，水流一慢，泥沙就沉下来，每年入海泥沙在十亿吨量级。于是分汊、沙洲、辫状河道：水分几股走，中间顶着沙岛，汛期冲掉，枯期又长出来。</p>
+<p>印度官方把”辫状与摆动”列为首要难题，10 个河段签了常年疏浚合同。挖泥能挖出深度，挖不出一条肯待在原地的河。</p>
+<p><img src="https://blogphoto.planetgis.cn/PicGo/2026-12-09-2e0d3b6fe78bb8ff0dd71e6b578e64b9-sz_447064.png" alt="恒河"></p>
+<p>15 世纪恒河主河道还在<strong>加尔各答</strong>附近入海，此后主流东移，老水道淤塞、枯季断流。几百年持续东挪的河，很难钉死一座港口。</p>
+<p>长江同样受季风支配，差别在水库群削洪补枯、三峡渠化 660 公里航道、护岸丁坝锁住河道。深槽不是天生的，是被固定下来的。</p>
+<h1 id="五、门不在自己手里，货也不在河边"><a href="#五、门不在自己手里，货也不在河边" class="headerlink" title="五、门不在自己手里，货也不在河边"></a>五、门不在自己手里，货也不在河边</h1><p>1947 年印巴分治，恒河三角洲与出海口划归东巴基斯坦（今孟加拉国）。下游改称帕德玛河，汇合布拉马普特拉河后入海。印度握着上游，握不到门。</p>
+<p>上世纪 70 年代，印度建法拉卡拦河坝，引水冲刷加尔各答港。下游旱季骤减，争端数十年，才有 1996 年那份条约。</p>
+<p><img src="https://blogphoto.planetgis.cn/PicGo/2026-12-09-b010d919293bcc02e275d111d6f3b666-sz_256058.jpeg" alt="恒河"></p>
+<p>最决定成败的一条最少被提起：官方清单还写着”回程无货、沿水道工业化程度低”。水道一号影响区近八成是耕地。货船不怕水浅，怕空船回来。</p>
+<p>长江承担沿江八成以上铁矿石、电煤和外贸货。有货才有船，有船才养得起常年疏浚。</p>
+<h1 id="尾声"><a href="#尾声" class="headerlink" title="尾声"></a>尾声</h1><blockquote>
+<p><strong>恒河缺的不是水。</strong></p>
+</blockquote>
+<p><strong>· 缺水稳：八成降水压在四个月。</strong></p>
+<p><strong>· 缺槽定：主槽一路东移。</strong></p>
+<p><strong>· 缺门：出海口在国界另一边。</strong></p>
+<p><strong>· 缺回头货：河边是农田。</strong></p>
+<p>这四样，长江也不是天生的：水库、船闸、护岸、整治、港口与产业带，几十年一样样加上去。</p>
+<p>2025 年，长江 42 亿吨；全印度所有国家水道，1.46 亿吨。差距写在水量表上，答案不在水量表上。</p>
+<p><img src="https://blogphoto.planetgis.cn/PicGo/2026-12-09-039e963f044b005189f4a14567ac7b25-sz_283319.jpeg" alt="中国"></p>
+<p>12 月 12 日之后，条约续不续，恒河还是那条恒河。决定它能不能跑船的，不是分到多少水，是有没有人把水、沙、货和边界一起管起来。</p>
+<p>“黄金水道”四个字，”水道”是河给的，”黄金”是人挣的。</p>
+<hr>
+<p>欢迎关注【那山那海那座城】，了解更多地理知识~</p>
+
+<div class="wx-follow-card" style="--wx-accent:#07C160">
+  <div class="wx-follow-card__text">
+    <span class="wx-follow-card__badge"><i></i>WECHAT OFFICIAL ACCOUNT</span>
+    <div class="wx-follow-card__title">那山那海那座城<small>公众号</small></div>
+    <p class="wx-follow-card__desc">每周更新地理与 AI 交叉领域的深度长文——用地图讲清世界正在发生的变化。扫码关注，第一时间收到新文章。</p>
+    <div class="wx-follow-card__meta"><span class="wx-follow-card__chip">已更新 <b>292</b> 篇</span><span class="wx-follow-card__chip">地理 · GIS · AI</span><span class="wx-follow-card__chip">每周至少 1 更</span></div>
+  </div>
+  <div class="wx-follow-card__qr">
+    <div class="wx-follow-card__qrbox" role="button" tabindex="0" aria-label="点击放大二维码">
+      <img src="/img/wechat-qrcode.jpg" alt="公众号二维码">
+    </div>
+    <div class="wx-follow-card__cap">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 7V5a2 2 0 0 1 2-2h2M17 3h2a2 2 0 0 1 2 2v2M21 17v2a2 2 0 0 1-2 2h-2M7 21H5a2 2 0 0 1-2-2v-2"/><path d="M7 12h10"/></svg>
+      微信扫一扫
+    </div>
+  </div>
+</div>]]></content>
+      <categories>
+        <category>地理科普</category>
+      </categories>
+      <tags>
+        <tag>博客</tag>
+        <tag>地理科普</tag>
+        <tag>印度</tag>
+        <tag>恒河</tag>
       </tags>
   </entry>
 </search>

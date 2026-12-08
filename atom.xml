@@ -10,7 +10,26 @@
   <rights>All rights reserved 2026, 星球小捕手</rights>
   <subtitle>用数据讲述地球变化，用地图发现世界的温度</subtitle>
   <title>星球小捕手</title>
-  <updated>2026-12-07T16:12:40.000Z</updated>
+  <updated>2026-12-08T16:55:42.000Z</updated>
+  <entry>
+    <author>
+      <name>星球小捕手</name>
+    </author>
+    <category term="地理科普" scheme="https://blog.planetgis.cn/categories/%E5%9C%B0%E7%90%86%E7%A7%91%E6%99%AE/"/>
+    <category term="博客" scheme="https://blog.planetgis.cn/tags/%E5%8D%9A%E5%AE%A2/"/>
+    <category term="地理科普" scheme="https://blog.planetgis.cn/tags/%E5%9C%B0%E7%90%86%E7%A7%91%E6%99%AE/"/>
+    <category term="印度" scheme="https://blog.planetgis.cn/tags/%E5%8D%B0%E5%BA%A6/"/>
+    <category term="恒河" scheme="https://blog.planetgis.cn/tags/%E6%81%92%E6%B2%B3/"/>
+    <id>https://blog.planetgis.cn/archives/31873734.html</id>
+    <link href="https://blog.planetgis.cn/archives/31873734.html"/>
+    <published>2026-12-08T16:55:42.000Z</published>
+    <summary>
+      <![CDATA[<p><img src="https://blogphoto.planetgis.cn/PicGo/2026-12-09-de0be080ec3472ff61e34358cbea37d4-sz_223681.jpeg" alt="恒河"></p>
+<h1 id="一、河流条约">]]>
+    </summary>
+    <title>印度恒河为什么没有航运能力？</title>
+    <updated>2026-12-08T16:55:42.000Z</updated>
+  </entry>
   <entry>
     <author>
       <name>星球小捕手</name>
@@ -327,18 +346,5 @@
     <summary>2021年，一条消息刷屏：黑龙江鹤岗，一套50多平的二手房，几万块就能拿下。算下来每平米不到2000——还不够很多城市一平米的装修钱。 后来更离谱，&quot;1.5万全款买房&quot;直接上了热搜。</summary>
     <title>3万一套房的鹤岗，正在替所有资源城市预演未来</title>
     <updated>2026-09-16T16:10:26.000Z</updated>
-  </entry>
-  <entry>
-    <author>
-      <name>星球小捕手</name>
-    </author>
-    <category term="地理科普" scheme="https://blog.planetgis.cn/categories/%E5%9C%B0%E7%90%86%E7%A7%91%E6%99%AE/"/>
-    <category term="地理科普" scheme="https://blog.planetgis.cn/tags/%E5%9C%B0%E7%90%86%E7%A7%91%E6%99%AE/"/>
-    <id>https://blog.planetgis.cn/archives/6a8315c7.html</id>
-    <link href="https://blog.planetgis.cn/archives/6a8315c7.html"/>
-    <published>2026-09-16T16:07:48.000Z</published>
-    <summary>你有没有算过一笔账： 一个程序员在北京，月薪2万，扣完房租、社保、吃饭，月底能剩3000块就算自律。 ▲北京夜景 同样一个程序员，拿着北京的工资，搬到大理，房租从6000降到1500，吃饭从外卖变成了…</summary>
-    <title>地理套利：世界上最古老的作弊码</title>
-    <updated>2026-09-16T16:07:48.000Z</updated>
   </entry>
 </feed>
