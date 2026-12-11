@@ -22490,7 +22490,7 @@
     <span class="wx-follow-card__badge"><i></i>WECHAT OFFICIAL ACCOUNT</span>
     <div class="wx-follow-card__title">那山那海那座城<small>公众号</small></div>
     <p class="wx-follow-card__desc">每周更新地理与 AI 交叉领域的深度长文——用地图讲清世界正在发生的变化。扫码关注，第一时间收到新文章。</p>
-    <div class="wx-follow-card__meta"><span class="wx-follow-card__chip">已更新 <b>292</b> 篇</span><span class="wx-follow-card__chip">地理 · GIS · AI</span><span class="wx-follow-card__chip">每周至少 1 更</span></div>
+    <div class="wx-follow-card__meta"><span class="wx-follow-card__chip">已更新 <b>294</b> 篇</span><span class="wx-follow-card__chip">地理 · GIS · AI</span><span class="wx-follow-card__chip">每周至少 1 更</span></div>
   </div>
   <div class="wx-follow-card__qr">
     <div class="wx-follow-card__qrbox" role="button" tabindex="0" aria-label="点击放大二维码">
@@ -22510,6 +22510,126 @@
         <tag>地理科普</tag>
         <tag>印度</tag>
         <tag>恒河</tag>
+      </tags>
+  </entry>
+  <entry>
+    <title>广西未来会起飞吗？能跟广东平起平坐？</title>
+    <url>/archives/702b97ac.html</url>
+    <content><![CDATA[<p>**广西守着北部湾，却长期是个”内陆省”**。西南的货出海，要一路向东绕到珠三角。守着海，用不上海。</p>
+<p><img src="https://blogphoto.planetgis.cn/PicGo/2026-12-11-d6af8ede7bc8f79637c2bd58afc75d86-sz_350530.jpeg" alt="广西"></p>
+<p>2026年9月，平陆运河通航。这条134.2公里、投资727亿元的运河，把江和海缝在了一起。很多人开始问同一个问题：<strong>广西，是不是要起飞了？</strong></p>
+<p>《广西壮族自治区国土空间规划（2021—2035年）》，2023年国务院批复，它是广西未来十几年的空间蓝图。我把这份规划通读了一下，结论是<strong>：广西确实站上了风口，但”起飞”的方式，和大多数人想的不一样。</strong></p>
+<p><img src="https://blogphoto.planetgis.cn/PicGo/2026-12-11-f339a4ae460ffa8038a0330170cdd56e-sz_1610828.png" alt="广西"></p>
+<h1 id="一、广西曾经的“命门”"><a href="#一、广西曾经的“命门”" class="headerlink" title="一、广西曾经的“命门”"></a>一、广西曾经的“命门”</h1><p>广西的海岸线长达上千公里，北部湾就在家门口。可翻开中国水系图你会发现，<strong>广西大部分河流是往东流的</strong>——西江、郁江、柳江，一路汇入珠江，奔向广东。水往东走，货也往东走。</p>
+<p><img src="https://blogphoto.planetgis.cn/PicGo/2026-12-11-ac3f4da2bd69de349e090528a9a452f2-sz_57790.jpeg" alt="广西"></p>
+<p>过去，云南、贵州、广西西南部的货物想出海，得顺着西江绕道<strong>珠三角</strong>，多走上千公里。明明是沿海省份，干的却是内陆的活。</p>
+<p><strong>这就是广西几十年的命门：区位靠海，水系却把它推向内地。</strong></p>
+<p><strong>规划中，广西给自己的总体定位是：</strong></p>
+<p><img src="https://blogphoto.planetgis.cn/PicGo/2026-12-11-9e36486058d2dd3a831823ac1c08e468-sz_297737.png" alt="广西"></p>
+<h1 id="二、规划下的三枚棋子"><a href="#二、规划下的三枚棋子" class="headerlink" title="二、规划下的三枚棋子"></a>二、规划下的三枚棋子</h1><p>规划把全区的空间格局概括成四个字母都念不顺的口诀：”六八四三”。竞争的底盘是<strong>六片农业主产区、八桂山水生态屏障、四片城镇化优势区、三大开放网络</strong>。真正决定”谁能起飞”的，是城镇化——“两轴一区一带”。</p>
+<p><img src="https://blogphoto.planetgis.cn/PicGo/2026-12-11-fc20877f49161f8ddcd784cc691d25c4-sz_1349356.png" alt="广西"></p>
+<p><strong>第一枚棋子：南宁，当核心。</strong></p>
+<p>规划写明，要以南宁市为中心培育现代化都市圈，作为全区发展的<strong>核心引擎</strong>。南宁的定位是”面向东盟开放合作的国际化大都市”。到2035年，广西城镇人口约4000万人，形成一个特大城市、四个大城市、七个中等城市、七十二个小城市的体系。资源往哪里集中，答案很清楚：<strong>强省会</strong>。</p>
+<p><img src="https://blogphoto.planetgis.cn/PicGo/2026-12-11-d307a8e9452f482496f106068297ba02-sz_1456067.png" alt="广西"></p>
+<p><strong>第二枚棋子：北钦防，当增长极。</strong></p>
+<p><strong>北海、钦州、防城港三市要一体化</strong>，建广西北部湾国际门户港。三座城市还做了分工：<em>北海做邮轮母港和冷链物流，钦州做集装箱中转和航运服务，防城港做大宗物资交易</em>。到2035年，规划要求沿海城市发展接近东部地区平均水平。这句话其实就是说：<strong>这是广西最有可能先富起来的地方</strong>。</p>
+<p><strong>第三枚棋子：平陆运河，当钥匙。</strong></p>
+<p>这是整个规划里最有分量的一笔。运河从南宁横州出发，经钦州灵山，沿钦江直入北部湾，可通航5000吨级船舶。通航后，西南地区货物出海缩短内河航程560公里以上，综合物流成本降低18%到30%，每年为社会节约运输费用超50亿元。</p>
+<p><img src="https://blogphoto.planetgis.cn/PicGo/2026-12-11-918a7ee491bc9939635c97b896ad357c-sz_2039847.png" alt="广西"></p>
+<p>更关键的是身份变了：南宁从”西江沿线城市”，升级为”江海联运枢纽城市”。广西第一次拥有了”江海联动”的空间骨架。</p>
+<h1 id="三、红线"><a href="#三、红线" class="headerlink" title="三、红线"></a>三、红线</h1><p>到2035年，耕地保有量不低于4872万亩，永久基本农田不低于4306万亩；生态保护红线面积不低于5.04万平方公里，占全区陆海总面积的20.74%；城镇开发边界，只能扩到2020年建设用地规模的1.3倍以内。</p>
+<p><img src="https://blogphoto.planetgis.cn/PicGo/2026-12-11-c71e8cc85da86690918453c8f9d980fd-sz_1129688.png" alt="广西"></p>
+<p>城市不能无限扩张，建设用地要从存量里抠。单位GDP建设用地使用面积要下降40%以上。这意味着，未来广西的城市化不是”铺开”，而是”收紧”——把有限的空间，喂给最能产生效益的地方。</p>
+<p><img src="https://blogphoto.planetgis.cn/PicGo/2026-12-11-677356fdc80c03439e1854c90410c8e1-sz_1100265.png" alt="广西"></p>
+<h1 id="结语"><a href="#结语" class="headerlink" title="结语"></a>结语</h1><p><img src="https://blogphoto.planetgis.cn/PicGo/2026-12-11-5587e0f89bcd39c6b422faf04b13dc98-sz_1132611.png" alt="广西"></p>
+<p>所以答案是：<strong>广西会起飞，但不会全域起飞，而是点状起飞、轴带起飞</strong>。</p>
+<p>南宁都市圈、北钦防沿海、平陆运河经济带、七个国家级边境口岸城镇，这些在”两轴一区一带”上的节点，会吸走大部分新增人口和产业。而桂西桂北的生态屏障、浔郁平原的粮仓，任务不是赶GDP，而是守住底线。</p>
+
+<div class="wx-follow-card" style="--wx-accent:#07C160">
+  <div class="wx-follow-card__text">
+    <span class="wx-follow-card__badge"><i></i>WECHAT OFFICIAL ACCOUNT</span>
+    <div class="wx-follow-card__title">那山那海那座城<small>公众号</small></div>
+    <p class="wx-follow-card__desc">每周更新地理与 AI 交叉领域的深度长文——用地图讲清世界正在发生的变化。扫码关注，第一时间收到新文章。</p>
+    <div class="wx-follow-card__meta"><span class="wx-follow-card__chip">已更新 <b>294</b> 篇</span><span class="wx-follow-card__chip">地理 · GIS · AI</span><span class="wx-follow-card__chip">每周至少 1 更</span></div>
+  </div>
+  <div class="wx-follow-card__qr">
+    <div class="wx-follow-card__qrbox" role="button" tabindex="0" aria-label="点击放大二维码">
+      <img src="/img/wechat-qrcode.jpg" alt="公众号二维码">
+    </div>
+    <div class="wx-follow-card__cap">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 7V5a2 2 0 0 1 2-2h2M17 3h2a2 2 0 0 1 2 2v2M21 17v2a2 2 0 0 1-2 2h-2M7 21H5a2 2 0 0 1-2-2v-2"/><path d="M7 12h10"/></svg>
+      微信扫一扫
+    </div>
+  </div>
+</div>]]></content>
+      <categories>
+        <category>地理科普</category>
+      </categories>
+      <tags>
+        <tag>博客</tag>
+        <tag>地理科普</tag>
+        <tag>广东</tag>
+        <tag>广西</tag>
+      </tags>
+  </entry>
+  <entry>
+    <title>我制作了一个【全国车牌代码互动地图】</title>
+    <url>/archives/688e00af.html</url>
+    <content><![CDATA[<blockquote>
+<p><strong>B 是深圳。那粤X 是哪？</strong></p>
+</blockquote>
+<p>答案是广东佛山——顺德区。佛山一个城市用了粤E、粤X、粤Y 三个代号，是「<strong>一城多号段</strong>」里最常被问到的一个。全国像这样的城市有十几座：郑州有豫A 和豫V，青岛有鲁B 和鲁U，成都有川A 和川G。号段不够用了，就再加一个字母。</p>
+<p>这张图把 31 个省级行政区的 409 个发牌机关代号铺到地面上。点开任意城市，右侧就是它的代号；按颜色能直接读出这个省属于哪个地理大区。输入 粤B 或 佛山，地图立刻飞过去。</p>
+<p><img src="https://blogphoto.planetgis.cn/PicGo/2026-12-11-5d3837fa53664ef60f877f7dbfc0e87a-sz_284497.jpeg" alt="车牌"></p>
+<p>车牌代码不是行政区划代码。它记的是「这辆车在哪登记」，不记「车主住哪」。行政区会合并、会改名，号段却往往留着——例如莱芜并进济南七年了，鲁S的车还依旧在路上。</p>
+<p>地图左下角，我增加了一个【设置】按钮，点击可以切换底图，目前有三个底图可以选择。分别是<strong>卫星影像、矢量路网、深色</strong>。下图是“深色”模式。</p>
+<p><img src="https://blogphoto.planetgis.cn/PicGo/2026-12-11-7ee5889b1b93fc0fb1083f7454ab512f-sz_173432.jpeg" alt="车牌"></p>
+<p>以矢量路网为例，点击左侧的目录中的城市（也可以在搜索框进行搜索），即可以跳转到对应的城市地图，并且能在右上角出现关于这座城市的车牌信息。</p>
+<p><img src="https://blogphoto.planetgis.cn/PicGo/2026-12-11-6e5b9338911a8da941dac7648022c38f-sz_1418213.png" alt="车牌"></p>
+<p>当然，也可以直接点击地图，查看各个城市的车牌信息。以<strong>山东</strong>为例，大家应该都听过“鲁A济南车，鲁B青岛的……”这首歌，我放大到山东区域，可以看到济南其实有两个车牌，卡片显示济南车牌有“鲁A”和“鲁S”。卡片中显示车牌代号“鲁”的由来：<strong>春秋鲁国所在，孔子故里，山东简称鲁</strong>。以及“鲁S”车牌的由来：鲁S原莱芜市代号，2019 年莱芜并入济南后不再新发。</p>
+<p><img src="https://blogphoto.planetgis.cn/PicGo/2026-12-11-f65f76af35213df45a7029c9650f8a81-sz_801204.png" alt="车牌"></p>
+<p>山东这个地方的车牌挺有意思的，我发现不仅是济南有双车牌，烟台、潍坊、青岛和临沂也都是双车牌。</p>
+<p><img src="https://blogphoto.planetgis.cn/PicGo/2026-12-11-ae180d3be8ce8d25407e2c7c1f4460a5-sz_710785.png" alt="车牌"></p>
+<blockquote>
+<p><strong>比较有意思的车牌还出现在北京、天津、重庆和上海，这四个直辖市。</strong></p>
+</blockquote>
+<p><strong>北京</strong>代号不按区县逐区排列。京A 为市区号段，京B 多用于出租车等营运车；京G、京Y 曾是远郊专用号段，2009 年后不再按区域发放。</p>
+<p><strong>天津</strong>没有公开的区域代号规则。津A 为中心城区，其余字母按启用先后顺延，主要作增补号段。</p>
+<p><strong>重庆</strong>代号沿用原车管分所辖区：渝A、渝B 主城，渝C 原永川，渝F 原万州，渝G 原涪陵，渝H 原黔江；渝D 是全市增补号段。</p>
+<p>至于<strong>上海</strong>，沪A 给中心城区；沪C 是外环以外的郊区号牌，不得驶入外环以内；沪B、沪D 等为中心城区增补号段。</p>
+<p><img src="https://blogphoto.planetgis.cn/PicGo/2026-12-11-74932cb8bcef05109627f054928a2b4d-sz_997895.png" alt="车牌"></p>
+<p>海南的车牌，代号按地理分片：琼A 海口、琼B 三亚；琼C 管琼北琼东，琼D 管琼西琼中；琼E 属洋浦，琼F 随儋州升格启用。</p>
+<p>我试了一下，这个互动地图手机也能正常打开。大家可以点击链接进入互动地图：<a href="https://planetgis.cn/maps/china-license-plate-codes/full">全国车牌代码互动地图 · 409 个发牌机关代号 · 按城市查车牌 · 互动地图</a></p>
+<p><img src="https://blogphoto.planetgis.cn/PicGo/2026-12-11-a9d50c52c377a6d701c8dd146bffec82-sz_494148.png" alt="车牌"></p>
+<p>另外，我还做了一个【全国车牌代码对照表】，大家也可以直接在搜索框中查询自己想找的城市代码。<a href="https://planetgis.cn/learn/china-license-plate-codes">全国车牌代码对照表：31 省车牌简称与 409 个发牌城市代号（粤B 是哪里）</a></p>
+<p><img src="https://blogphoto.planetgis.cn/PicGo/2026-12-11-97848290f9422a70a5a5f295b2fd1f65-sz_237467.png" alt="车牌"></p>
+<p>我还插入之前自制的各省车牌专题图，感兴趣的可以看看。备注：制作的专题图有一定实效性，请注意甄别。<a href="https://blog.planetgis.cn/gallery/plate/">车牌系列 | 星球小捕手</a></p>
+<p><img src="https://blogphoto.planetgis.cn/PicGo/2026-12-11-5e961b30cd48e740ec922ef8c17efa1a-sz_532455.png" alt="车牌"></p>
+
+<div class="wx-follow-card" style="--wx-accent:#07C160">
+  <div class="wx-follow-card__text">
+    <span class="wx-follow-card__badge"><i></i>WECHAT OFFICIAL ACCOUNT</span>
+    <div class="wx-follow-card__title">那山那海那座城<small>公众号</small></div>
+    <p class="wx-follow-card__desc">每周更新地理与 AI 交叉领域的深度长文——用地图讲清世界正在发生的变化。扫码关注，第一时间收到新文章。</p>
+    <div class="wx-follow-card__meta"><span class="wx-follow-card__chip">已更新 <b>294</b> 篇</span><span class="wx-follow-card__chip">地理 · GIS · AI</span><span class="wx-follow-card__chip">每周至少 1 更</span></div>
+  </div>
+  <div class="wx-follow-card__qr">
+    <div class="wx-follow-card__qrbox" role="button" tabindex="0" aria-label="点击放大二维码">
+      <img src="/img/wechat-qrcode.jpg" alt="公众号二维码">
+    </div>
+    <div class="wx-follow-card__cap">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 7V5a2 2 0 0 1 2-2h2M17 3h2a2 2 0 0 1 2 2v2M21 17v2a2 2 0 0 1-2 2h-2M7 21H5a2 2 0 0 1-2-2v-2"/><path d="M7 12h10"/></svg>
+      微信扫一扫
+    </div>
+  </div>
+</div>]]></content>
+      <categories>
+        <category>互动地图</category>
+      </categories>
+      <tags>
+        <tag>博客</tag>
+        <tag>互动地图</tag>
+        <tag>车牌</tag>
       </tags>
   </entry>
 </search>

@@ -10,7 +10,46 @@
   <rights>All rights reserved 2026, 星球小捕手</rights>
   <subtitle>用数据讲述地球变化，用地图发现世界的温度</subtitle>
   <title>星球小捕手</title>
-  <updated>2026-12-08T16:55:42.000Z</updated>
+  <updated>2026-12-11T12:31:46.000Z</updated>
+  <entry>
+    <author>
+      <name>星球小捕手</name>
+    </author>
+    <category term="互动地图" scheme="https://blog.planetgis.cn/categories/%E4%BA%92%E5%8A%A8%E5%9C%B0%E5%9B%BE/"/>
+    <category term="博客" scheme="https://blog.planetgis.cn/tags/%E5%8D%9A%E5%AE%A2/"/>
+    <category term="互动地图" scheme="https://blog.planetgis.cn/tags/%E4%BA%92%E5%8A%A8%E5%9C%B0%E5%9B%BE/"/>
+    <category term="车牌" scheme="https://blog.planetgis.cn/tags/%E8%BD%A6%E7%89%8C/"/>
+    <id>https://blog.planetgis.cn/archives/688e00af.html</id>
+    <link href="https://blog.planetgis.cn/archives/688e00af.html"/>
+    <published>2026-12-11T12:31:46.000Z</published>
+    <summary>
+      <![CDATA[<blockquote>
+<p><strong>B 是深圳。那粤X 是哪？</strong></p>
+</blockquote>
+<p>答案是广东佛山——顺德区。佛山一个城市用了粤E、粤X、粤Y 三个代号，是「<strong>一城多号段</strong>」里最常被问到的一个。全国]]>
+    </summary>
+    <title>我制作了一个【全国车牌代码互动地图】</title>
+    <updated>2026-12-11T12:31:46.000Z</updated>
+  </entry>
+  <entry>
+    <author>
+      <name>星球小捕手</name>
+    </author>
+    <category term="地理科普" scheme="https://blog.planetgis.cn/categories/%E5%9C%B0%E7%90%86%E7%A7%91%E6%99%AE/"/>
+    <category term="博客" scheme="https://blog.planetgis.cn/tags/%E5%8D%9A%E5%AE%A2/"/>
+    <category term="地理科普" scheme="https://blog.planetgis.cn/tags/%E5%9C%B0%E7%90%86%E7%A7%91%E6%99%AE/"/>
+    <category term="广东" scheme="https://blog.planetgis.cn/tags/%E5%B9%BF%E4%B8%9C/"/>
+    <category term="广西" scheme="https://blog.planetgis.cn/tags/%E5%B9%BF%E8%A5%BF/"/>
+    <id>https://blog.planetgis.cn/archives/702b97ac.html</id>
+    <link href="https://blog.planetgis.cn/archives/702b97ac.html"/>
+    <published>2026-12-11T12:28:35.000Z</published>
+    <summary>
+      <![CDATA[<p>**广西守着北部湾，却长期是个”内陆省”**。西南的货出海，要一路向东绕到珠三角。守着海，用不上海。</p>
+<p><img src="https://blogphoto.planetgis.cn/PicGo/2026-12-11-d6af8ede7bc8f79637c2b]]>
+    </summary>
+    <title>广西未来会起飞吗？能跟广东平起平坐？</title>
+    <updated>2026-12-11T12:28:35.000Z</updated>
+  </entry>
   <entry>
     <author>
       <name>星球小捕手</name>
@@ -319,32 +358,5 @@
     <summary>粤港澳大湾区，谁说了算？ 有人脱口而出：深圳啊，GDP最高。有人不服：广州是省会，凭什么听深圳的？还有人冷笑：香港才是真·国际范，人民币出海都得过它那一关。 大湾区这三位&quot;顶流&quot;，吵了这么多年。</summary>
     <title>广州、深圳、香港？大湾区谁说了算？</title>
     <updated>2026-09-21T07:53:27.000Z</updated>
-  </entry>
-  <entry>
-    <author>
-      <name>星球小捕手</name>
-    </author>
-    <category term="地理科普" scheme="https://blog.planetgis.cn/categories/%E5%9C%B0%E7%90%86%E7%A7%91%E6%99%AE/"/>
-    <category term="地理科普" scheme="https://blog.planetgis.cn/tags/%E5%9C%B0%E7%90%86%E7%A7%91%E6%99%AE/"/>
-    <category term="广东" scheme="https://blog.planetgis.cn/tags/%E5%B9%BF%E4%B8%9C/"/>
-    <id>https://blog.planetgis.cn/archives/2f89212.html</id>
-    <link href="https://blog.planetgis.cn/archives/2f89212.html"/>
-    <published>2026-09-21T07:47:57.000Z</published>
-    <summary>2024年6月30日下午3点，伶仃洋上立起一座&quot;海上风筝&quot;——深中通道正式通车。这条全长约24公里、集&quot;桥、岛、隧、水下互通&quot;于一体的超级工程，总投资约446亿元，把深圳到中山的车程从2小时压到了30…</summary>
-    <title>深中通道通了，中山房价却利好出尽？</title>
-    <updated>2026-09-21T07:47:57.000Z</updated>
-  </entry>
-  <entry>
-    <author>
-      <name>星球小捕手</name>
-    </author>
-    <category term="地理科普" scheme="https://blog.planetgis.cn/categories/%E5%9C%B0%E7%90%86%E7%A7%91%E6%99%AE/"/>
-    <category term="地理科普" scheme="https://blog.planetgis.cn/tags/%E5%9C%B0%E7%90%86%E7%A7%91%E6%99%AE/"/>
-    <id>https://blog.planetgis.cn/archives/a969f437.html</id>
-    <link href="https://blog.planetgis.cn/archives/a969f437.html"/>
-    <published>2026-09-16T16:10:26.000Z</published>
-    <summary>2021年，一条消息刷屏：黑龙江鹤岗，一套50多平的二手房，几万块就能拿下。算下来每平米不到2000——还不够很多城市一平米的装修钱。 后来更离谱，&quot;1.5万全款买房&quot;直接上了热搜。</summary>
-    <title>3万一套房的鹤岗，正在替所有资源城市预演未来</title>
-    <updated>2026-09-16T16:10:26.000Z</updated>
   </entry>
 </feed>
