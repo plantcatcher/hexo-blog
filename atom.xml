@@ -10,7 +10,48 @@
   <rights>All rights reserved 2026, 星球小捕手</rights>
   <subtitle>用数据讲述地球变化，用地图发现世界的温度</subtitle>
   <title>星球小捕手</title>
-  <updated>2026-12-11T12:31:46.000Z</updated>
+  <updated>2026-12-18T15:24:20.000Z</updated>
+  <entry>
+    <author>
+      <name>星球小捕手</name>
+    </author>
+    <category term="地理科普" scheme="https://blog.planetgis.cn/categories/%E5%9C%B0%E7%90%86%E7%A7%91%E6%99%AE/"/>
+    <category term="博客" scheme="https://blog.planetgis.cn/tags/%E5%8D%9A%E5%AE%A2/"/>
+    <category term="地理科普" scheme="https://blog.planetgis.cn/tags/%E5%9C%B0%E7%90%86%E7%A7%91%E6%99%AE/"/>
+    <category term="城市" scheme="https://blog.planetgis.cn/tags/%E5%9F%8E%E5%B8%82/"/>
+    <category term="东莞" scheme="https://blog.planetgis.cn/tags/%E4%B8%9C%E8%8E%9E/"/>
+    <id>https://blog.planetgis.cn/archives/4c02fc83.html</id>
+    <link href="https://blog.planetgis.cn/archives/4c02fc83.html"/>
+    <published>2026-12-18T15:24:20.000Z</published>
+    <summary>
+      <![CDATA[<blockquote>
+<p><strong>先说结论，这句话可能得罪一半东莞人：</strong></p>
+</blockquote>
+<p><strong>东莞房价跌破腰斩，不是坏事。真正的坏事，是这座城市从来没被当成一座”城市”来看待。</strong></p>
+<p>它]]>
+    </summary>
+    <title>夹在广深之间，东莞房价腰斩：这是最好的时代，还是被挤干的开始？</title>
+    <updated>2026-12-18T15:24:20.000Z</updated>
+  </entry>
+  <entry>
+    <author>
+      <name>星球小捕手</name>
+    </author>
+    <category term="地理科普" scheme="https://blog.planetgis.cn/categories/%E5%9C%B0%E7%90%86%E7%A7%91%E6%99%AE/"/>
+    <category term="博客" scheme="https://blog.planetgis.cn/tags/%E5%8D%9A%E5%AE%A2/"/>
+    <category term="地理科普" scheme="https://blog.planetgis.cn/tags/%E5%9C%B0%E7%90%86%E7%A7%91%E6%99%AE/"/>
+    <category term="非洲" scheme="https://blog.planetgis.cn/tags/%E9%9D%9E%E6%B4%B2/"/>
+    <category term="马达加斯加" scheme="https://blog.planetgis.cn/tags/%E9%A9%AC%E8%BE%BE%E5%8A%A0%E6%96%AF%E5%8A%A0/"/>
+    <id>https://blog.planetgis.cn/archives/7f0e774c.html</id>
+    <link href="https://blog.planetgis.cn/archives/7f0e774c.html"/>
+    <published>2026-12-18T15:21:15.000Z</published>
+    <summary>
+      <![CDATA[<p><img src="https://blogphoto.planetgis.cn/PicGo/2026-12-18-7e7a8d6d8a769a78c6de11375c1ea2f3-sz_1097079.png" alt="非洲"></p>
+<h1 id="一个不该存在的动]]>
+    </summary>
+    <title>世界第四大岛，是一场持续8000万年的实验</title>
+    <updated>2026-12-18T15:21:15.000Z</updated>
+  </entry>
   <entry>
     <author>
       <name>星球小捕手</name>
@@ -328,35 +369,5 @@
     <summary>巴蜀湖时期的中国，大半个东部还泡在海里。 你大概听过&quot;巴蜀湖&quot;——传说四川盆地曾经是烟波浩渺的大湖，恐龙在湖边慢悠悠吃草。</summary>
     <title>亿万年前的巴蜀湖：那时中国，大半泡在海里</title>
     <updated>2026-09-23T09:13:05.000Z</updated>
-  </entry>
-  <entry>
-    <author>
-      <name>星球小捕手</name>
-    </author>
-    <category term="地理科普" scheme="https://blog.planetgis.cn/categories/%E5%9C%B0%E7%90%86%E7%A7%91%E6%99%AE/"/>
-    <category term="地理科普" scheme="https://blog.planetgis.cn/tags/%E5%9C%B0%E7%90%86%E7%A7%91%E6%99%AE/"/>
-    <category term="东南亚" scheme="https://blog.planetgis.cn/tags/%E4%B8%9C%E5%8D%97%E4%BA%9A/"/>
-    <category term="广西" scheme="https://blog.planetgis.cn/tags/%E5%B9%BF%E8%A5%BF/"/>
-    <category term="平陆运河" scheme="https://blog.planetgis.cn/tags/%E5%B9%B3%E9%99%86%E8%BF%90%E6%B2%B3/"/>
-    <id>https://blog.planetgis.cn/archives/6183a338.html</id>
-    <link href="https://blog.planetgis.cn/archives/6183a338.html"/>
-    <published>2026-09-21T07:55:19.000Z</published>
-    <summary>9月16日，广西钦州马道枢纽，一声汽笛划破山谷。一艘5000吨级货船缓缓驶过人字闸门，沿钦江一路向南，直奔北部湾。 这不是一条普通的船。</summary>
-    <title>平陆运河，利好钦州、南宁、还是东南亚？</title>
-    <updated>2026-09-21T07:55:19.000Z</updated>
-  </entry>
-  <entry>
-    <author>
-      <name>星球小捕手</name>
-    </author>
-    <category term="地理科普" scheme="https://blog.planetgis.cn/categories/%E5%9C%B0%E7%90%86%E7%A7%91%E6%99%AE/"/>
-    <category term="地理科普" scheme="https://blog.planetgis.cn/tags/%E5%9C%B0%E7%90%86%E7%A7%91%E6%99%AE/"/>
-    <category term="广东" scheme="https://blog.planetgis.cn/tags/%E5%B9%BF%E4%B8%9C/"/>
-    <id>https://blog.planetgis.cn/archives/6eb886d7.html</id>
-    <link href="https://blog.planetgis.cn/archives/6eb886d7.html"/>
-    <published>2026-09-21T07:53:27.000Z</published>
-    <summary>粤港澳大湾区，谁说了算？ 有人脱口而出：深圳啊，GDP最高。有人不服：广州是省会，凭什么听深圳的？还有人冷笑：香港才是真·国际范，人民币出海都得过它那一关。 大湾区这三位&quot;顶流&quot;，吵了这么多年。</summary>
-    <title>广州、深圳、香港？大湾区谁说了算？</title>
-    <updated>2026-09-21T07:53:27.000Z</updated>
   </entry>
 </feed>

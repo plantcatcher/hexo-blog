@@ -22550,7 +22550,7 @@
     <span class="wx-follow-card__badge"><i></i>WECHAT OFFICIAL ACCOUNT</span>
     <div class="wx-follow-card__title">那山那海那座城<small>公众号</small></div>
     <p class="wx-follow-card__desc">每周更新地理与 AI 交叉领域的深度长文——用地图讲清世界正在发生的变化。扫码关注，第一时间收到新文章。</p>
-    <div class="wx-follow-card__meta"><span class="wx-follow-card__chip">已更新 <b>294</b> 篇</span><span class="wx-follow-card__chip">地理 · GIS · AI</span><span class="wx-follow-card__chip">每周至少 1 更</span></div>
+    <div class="wx-follow-card__meta"><span class="wx-follow-card__chip">已更新 <b>296</b> 篇</span><span class="wx-follow-card__chip">地理 · GIS · AI</span><span class="wx-follow-card__chip">每周至少 1 更</span></div>
   </div>
   <div class="wx-follow-card__qr">
     <div class="wx-follow-card__qrbox" role="button" tabindex="0" aria-label="点击放大二维码">
@@ -22611,7 +22611,7 @@
     <span class="wx-follow-card__badge"><i></i>WECHAT OFFICIAL ACCOUNT</span>
     <div class="wx-follow-card__title">那山那海那座城<small>公众号</small></div>
     <p class="wx-follow-card__desc">每周更新地理与 AI 交叉领域的深度长文——用地图讲清世界正在发生的变化。扫码关注，第一时间收到新文章。</p>
-    <div class="wx-follow-card__meta"><span class="wx-follow-card__chip">已更新 <b>294</b> 篇</span><span class="wx-follow-card__chip">地理 · GIS · AI</span><span class="wx-follow-card__chip">每周至少 1 更</span></div>
+    <div class="wx-follow-card__meta"><span class="wx-follow-card__chip">已更新 <b>296</b> 篇</span><span class="wx-follow-card__chip">地理 · GIS · AI</span><span class="wx-follow-card__chip">每周至少 1 更</span></div>
   </div>
   <div class="wx-follow-card__qr">
     <div class="wx-follow-card__qrbox" role="button" tabindex="0" aria-label="点击放大二维码">
@@ -22630,6 +22630,166 @@
         <tag>博客</tag>
         <tag>互动地图</tag>
         <tag>车牌</tag>
+      </tags>
+  </entry>
+  <entry>
+    <title>世界第四大岛，是一场持续8000万年的实验</title>
+    <url>/archives/7f0e774c.html</url>
+    <content><![CDATA[<p><img src="https://blogphoto.planetgis.cn/PicGo/2026-12-18-7e7a8d6d8a769a78c6de11375c1ea2f3-sz_1097079.png" alt="非洲"></p>
+<h1 id="一个不该存在的动物"><a href="#一个不该存在的动物" class="headerlink" title="一个不该存在的动物"></a>一个不该存在的动物</h1><p>马达加斯加有一种动物，叫<strong>狐猴</strong>。</p>
+<p>眼睛朝前，手指能抓，鼻子是湿的。像猴，又不是猴。全世界野生狐猴只住在这座岛上，出了岛，一只都没有。</p>
+<p><img src="https://blogphoto.planetgis.cn/PicGo/2026-12-18-8a4bdc030915334897ede65fb71d8fa6-sz_201506.jpeg" alt="非洲"></p>
+<p>不止狐猴。全球现存 8 种猴面包树，马达加斯加一种不少；成片的猴面包树林，也只剩这里。全球约 150 种变色龙，差不多一半挤在这座岛上。</p>
+<p><img src="https://blogphoto.planetgis.cn/PicGo/2026-12-18-e390246fb3c2c6e3b5ffe82d2b2f8713-sz_77914.jpeg" alt="非洲"></p>
+<p>一座岛，凭什么装下这么多”别处没有”？</p>
+<p><strong>答案不在动物身上，在海底。</strong></p>
+<h1 id="一块被甩开两次的大陆"><a href="#一块被甩开两次的大陆" class="headerlink" title="一块被甩开两次的大陆"></a>一块被甩开两次的大陆</h1><p>把时间倒回 1.6 亿年。那时没有印度洋。马达加斯加贴在非洲东边，和印度、南极、澳洲一起，拼在<strong>冈瓦纳古陆</strong>上。</p>
+<p><img src="https://blogphoto.planetgis.cn/PicGo/2026-12-18-45dfe601990e679648145ea388e9b2f2-sz_2033993.png" alt="非洲"></p>
+<blockquote>
+<p><strong>然后大陆开始裂。</strong></p>
+</blockquote>
+<p>1.6 亿年前，<strong>马达加斯加</strong>从非洲身上撕下来，中间裂开莫桑比克海峡。今天最近处 386 公里。</p>
+<p>8800 万年前，它又和印度分开。印度一路向北，撞上亚洲，撞出喜马拉雅。马达加斯加留在原地，被印度洋围住。</p>
+<p><img src="https://blogphoto.planetgis.cn/PicGo/2026-12-18-baf8831f16f574dd1ab5c64f1644a5db-sz_1064241.gif" alt="非洲"></p>
+<p>这一围，就是 8000 万年。</p>
+<p><strong>没有陆桥，没有通道。岛上的动物出不去，大陆的动物进不来。演化被关进一间封闭的实验室，试剂只有岛上现有的这些东西。</strong></p>
+<h1 id="实验一：谁来扮演猴子"><a href="#实验一：谁来扮演猴子" class="headerlink" title="实验一：谁来扮演猴子"></a>实验一：谁来扮演猴子</h1><p>非洲大陆上，灵长类的对手是狮子、豹、鬣狗。想在地面活动，先得活下来。</p>
+<p><strong>马达加斯加没有这些大型食肉兽</strong>。岛上最大的捕食者叫马岛獴，体型只相当于一只中等大小的猫。</p>
+<p>压力小了，路就宽了。</p>
+<p>狐猴从这里起步，跑出 100 多种：有的在竹林里啃竹子，像熊猫；有的侧着身子横着跳，被叫”跳舞狐猴”；还有的尾巴比身体长，环纹一圈一圈，就是动画电影《马达加斯加》里的朱利安国王。</p>
+<p>同一套起点，在没有天敌的岛上，长成了一整个家族。</p>
+<p><img src="https://blogphoto.planetgis.cn/PicGo/2026-12-18-20f3b95f8aa839645efd60a7a3ec396b-sz_95751.jpeg" alt="非洲"></p>
+<h1 id="实验二：把树倒过来长"><a href="#实验二：把树倒过来长" class="headerlink" title="实验二：把树倒过来长"></a>实验二：把树倒过来长</h1><p>大陆上的树，要防的是火和啃食。到了马达加斯加，另一批植物选了另一条路：<strong>把水存在身体里</strong>。</p>
+<p>猴面包树把树干长成巨大的储水罐，粗到几个人抱不住。旱季掉光叶子，靠树干里的水活；雨季再长回来。</p>
+<p>它的树冠像根，根像树冠。远看，像被倒着插进地里。</p>
+<p><img src="https://blogphoto.planetgis.cn/PicGo/2026-12-18-17c46560b3828b32d1d064c9d99af702-sz_232142.jpeg" alt="非洲"></p>
+<p>全球现存 8 种猴面包树，这里一种不少。大陆上的同类先后消失，这座岛成了它们最后的标本馆。</p>
+<h1 id="实验三：颜色失控"><a href="#实验三：颜色失控" class="headerlink" title="实验三：颜色失控"></a>实验三：颜色失控</h1><p><img src="https://blogphoto.planetgis.cn/PicGo/2026-12-18-8ff76100822159d4933993fe7d35337b-sz_254705.png" alt="非洲"></p>
+<p>岛上约 150 种变色龙，近一半住在这里。小的只有指甲盖大，属于世界上最小的脊椎动物；大的能长到半米。</p>
+<p>蛙、鸟、兰花，都在往极端里长。岛上光兰花就有上千种。</p>
+<p><strong>孤立不只会让物种变少，也会让物种变怪</strong>。这里没有标准答案，每条演化路线都可以试。</p>
+<h1 id="实验室正在被拆"><a href="#实验室正在被拆" class="headerlink" title="实验室正在被拆"></a>实验室正在被拆</h1><p>8000 万年长出来的东西，正在几十年里消失。</p>
+<p>WWF 2026 年《地球生命力报告》：<strong>马达加斯加 98% 的狐猴物种受灭绝威胁</strong>。2002 到 2025 年，这里失去约 120 万公顷原始湿润林，约占原始面积的四分之一。环尾狐猴的种群，36 年下降约一半。</p>
+<p>原因并不神秘，反而是大家都能猜得到的：开垦、非法伐木、烧炭、采矿….</p>
+<p>但报告也给了另一半结论：保护只要长期做下去，种群可以恢复。这不是必然，是选择。</p>
+<p><img src="https://blogphoto.planetgis.cn/PicGo/2026-12-18-b25075b901aa07337d3781d13178755c-sz_84550.jpeg" alt="非洲"></p>
+<h1 id="尾声"><a href="#尾声" class="headerlink" title="尾声"></a>尾声</h1><p>与这座岛隔海相望的那片大陆，正在“裂开”。<strong>东非大裂谷</strong>一年拉开几毫米。几千万年后，那里可能长出下一个马达加斯加。</p>
+<p><img src="https://blogphoto.planetgis.cn/PicGo/2026-12-18-69f3f6ed61e95650455d7f69109ae6c4-sz_436932.png" alt="东非大裂谷"></p>
+<p>但不是每场实验，都有 8000 万年可以等。</p>
+<p>“独特”两个字，听着像礼物。它其实是一份很容易被撕掉的原件。</p>
+
+<div class="wx-follow-card" style="--wx-accent:#07C160">
+  <div class="wx-follow-card__text">
+    <span class="wx-follow-card__badge"><i></i>WECHAT OFFICIAL ACCOUNT</span>
+    <div class="wx-follow-card__title">那山那海那座城<small>公众号</small></div>
+    <p class="wx-follow-card__desc">每周更新地理与 AI 交叉领域的深度长文——用地图讲清世界正在发生的变化。扫码关注，第一时间收到新文章。</p>
+    <div class="wx-follow-card__meta"><span class="wx-follow-card__chip">已更新 <b>296</b> 篇</span><span class="wx-follow-card__chip">地理 · GIS · AI</span><span class="wx-follow-card__chip">每周至少 1 更</span></div>
+  </div>
+  <div class="wx-follow-card__qr">
+    <div class="wx-follow-card__qrbox" role="button" tabindex="0" aria-label="点击放大二维码">
+      <img src="/img/wechat-qrcode.jpg" alt="公众号二维码">
+    </div>
+    <div class="wx-follow-card__cap">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 7V5a2 2 0 0 1 2-2h2M17 3h2a2 2 0 0 1 2 2v2M21 17v2a2 2 0 0 1-2 2h-2M7 21H5a2 2 0 0 1-2-2v-2"/><path d="M7 12h10"/></svg>
+      微信扫一扫
+    </div>
+  </div>
+</div>]]></content>
+      <categories>
+        <category>地理科普</category>
+      </categories>
+      <tags>
+        <tag>博客</tag>
+        <tag>地理科普</tag>
+        <tag>非洲</tag>
+        <tag>马达加斯加</tag>
+      </tags>
+  </entry>
+  <entry>
+    <title>夹在广深之间，东莞房价腰斩：这是最好的时代，还是被挤干的开始？</title>
+    <url>/archives/4c02fc83.html</url>
+    <content><![CDATA[<blockquote>
+<p><strong>先说结论，这句话可能得罪一半东莞人：</strong></p>
+</blockquote>
+<p><strong>东莞房价跌破腰斩，不是坏事。真正的坏事，是这座城市从来没被当成一座”城市”来看待。</strong></p>
+<p>它夹在广州和深圳之间，像一块被两头挤压的三明治。表面看，左右逢源；往深看，左右失血。<strong>过去十年，靠”深圳外溢”三个字，房价从2万炒到4万，松山湖冲到7万</strong>。现在潮水退了，松山湖回到2.6万，个别楼盘从7万跌到1.6万，跌幅超过70%。</p>
+<p><img src="https://blogphoto.planetgis.cn/PicGo/2026-12-18-f62f25599efb2773267f80afb416592d-sz_418489.png" alt="东莞"></p>
+<blockquote>
+<p><strong>于是所有人都在问同一个问题：东莞，未来会更好还是更坏？</strong></p>
+</blockquote>
+<p>大部分人的答案是”<strong>看房价</strong>“。可这是最大的误判。房价只是结果，不是原因。东莞的真实命运，藏在一个更少人看的数字里——2025年，它净增人口22.96万，全国第二。<strong>人还在往里涌，钱却在往外撤</strong>。这个背离，才是理解东莞未来的钥匙。</p>
+<p><img src="https://blogphoto.planetgis.cn/PicGo/2026-12-18-5abb30f466b6e15a463e500f77f34f6f-sz_413906.jpeg" alt="东莞"></p>
+<h1 id="一、房价为什么会腰斩？因为它不是”住”出来的"><a href="#一、房价为什么会腰斩？因为它不是”住”出来的" class="headerlink" title="一、房价为什么会腰斩？因为它不是”住”出来的"></a>一、房价为什么会腰斩？因为它不是”住”出来的</h1><p>2021年下半年，东莞二手房均价冲到3.1万元&#x2F;㎡的高点。到2026年12月，网签均价滑到1.29万元&#x2F;㎡，严重缩水。而从2023年4月的2.43万算起，累计跌幅接近49%。</p>
+<p><img src="https://blogphoto.planetgis.cn/PicGo/2026-12-18-82e30491330161b82164a738fa80cfba-sz_42921.jpeg" alt="东莞"></p>
+<p>镇的层面更惨烈。厚街跌超56%，莞城跌约60%，南城跌约55%，28个镇里有9个均价跌破万元。神坛上的松山湖，从近4.5万退到2.6万—3.2万。南城某标杆盘，2021年7万&#x2F;㎡，如今急售价1.6万—1.7万，75㎡三房从550万缩水到238万。</p>
+<p><strong>为什么跌成这样？</strong></p>
+<p>因为这一轮上涨，从一开始就不是本地收入撑起来的。</p>
+<p><strong>东莞房价的定价逻辑，从来不是”在这里工作的人买得起”，而是”深圳买不起房的人能不能外溢过来”。</strong></p>
+<p>2016到2021年，深圳限购升级、房价高企，溢出购买力沿着两条线往东莞灌：一条是临深四镇——凤岗、塘厦、清溪、黄江，押的是”地铁通了就通深”；另一条是松山湖，押的是华为和科创概念。</p>
+<p><img src="https://blogphoto.planetgis.cn/PicGo/2026-12-18-d9d560ced06aa8536f32fdeb9879907e-sz_51763.jpeg" alt="东莞"></p>
+<p>这是预期，不是需求。预期一旦掉头，价格就还回去。深圳自身调整，两地套利空间收窄，外溢买盘从进场变成离场。跌掉的，恰恰是被预期抬起的那一段。</p>
+<h1 id="二、人没走，还在进——但他们是来租房，不是来接盘的"><a href="#二、人没走，还在进——但他们是来租房，不是来接盘的" class="headerlink" title="二、人没走，还在进——但他们是来租房，不是来接盘的"></a>二、人没走，还在进——但他们是来租房，不是来接盘的</h1><p>房价腰斩的同一时间，2025年东莞常住人口净增22.96万，全国第二，创下破千万以来单年新高。全市常住人口1080万，平均年龄不到34岁，全国最年轻的城市之一。高技术制造业增加值增长7.0%，先进制造业增长6.2%，规上工业企业超1.4万家。全球1&#x2F;5的智能手机、85%的潮玩在这里生产。</p>
+<p><strong>人来了，产业在涨，房子却跌。矛盾吗？一点都不。</strong></p>
+<p>因为来东莞的这22.96万人，进的不是售楼处，是城中村和工厂宿舍。</p>
+<p>看租房市场就懂了。东莞全市住宅平均租金26.43元&#x2F;㎡&#x2F;月，只有深圳的34%、广州的49%。一套核心区一房一厅2200元以上，城中村握手楼单间500到1000元。全市439个城中村，承载超过500万人的居住需求。</p>
+<p><img src="https://blogphoto.planetgis.cn/PicGo/2026-12-18-145905aaa158b962d142d1b729a62f3e-sz_412326.jpeg" alt="东莞"></p>
+<p>东莞的居住结构是：村居56%、厂居20%、商品房仅24%。绝大多数在这里创造GDP的人，从来没打算、也没可能在商品房市场接盘。</p>
+<p>于是房价和人口就脱钩了：</p>
+<ul>
+<li>房价跟着”深圳预期”走——预期在，价格就在；预期破，腰斩。</li>
+<li>人口跟着”制造业就业”走——订单在、工位在，人就年年净增。</li>
+</ul>
+<p>一个是金融，一个是实业。两条线，各走各的。这才是东莞房价跌、人口却涨的全部答案。</p>
+<p>**东莞不是一座”楼市城市”，是一座”就业城市”**。用楼市的尺子量它，从量错的那天起就错了。</p>
+<h1 id="三、夹在广深之间：是三明治，还是黄金腰位？"><a href="#三、夹在广深之间：是三明治，还是黄金腰位？" class="headerlink" title="三、夹在广深之间：是三明治，还是黄金腰位？"></a>三、夹在广深之间：是三明治，还是黄金腰位？</h1><p>现在回答开头那个问题：夹在广州和深圳之间，到底是福是祸？</p>
+<blockquote>
+<p><strong>先讲”祸”的一面。这是真实存在的，而且刻在骨子里。</strong></p>
+</blockquote>
+<p><strong>东莞是全国少有的”不设区”地级市</strong>——没有区县这一层，32个镇街（4街道+28镇）直接对市。听起来扁平高效，代价是：没有强中心，资源极度分散，每个镇都在各自为战。南城、东城、松山湖、长安、虎门，各有各的产业，各有各的房价，谁也吞不下谁。</p>
+<p><img src="https://blogphoto.planetgis.cn/PicGo/2026-12-18-2c270848449e2751362c48008a879923-sz_316265.png" alt="东莞"></p>
+<p>一个没有市中心的世界级制造业城市，天然缺少一个能吸附全市购买力的”价格锚”。广深的虹吸就趁虚而入：<strong>顶尖人才往深圳跑，高端服务业往广州走，留在东莞的，是最苦的制造环节和最便宜的居住成本</strong>。</p>
+<p>这是”夹心层”的宿命——你不定义一个中心，别人就会替你定义。</p>
+<blockquote>
+<p><strong>但”福”的一面，也在同一枚硬币的背面，而且分量更重。</strong></p>
+</blockquote>
+<p>看交通。2026年，东莞正在完成从”过路站”到”枢纽城”的一跃：穗深城际公交化运营，东莞西站换乘从15分钟压到2分钟；地铁1号线开通，与城际贯通；深江铁路滨海湾站动工，从滨海湾1站6到10分钟到广深；深圳13号线北延已通车，规划对接东莞5号线，形成”光明研发—松山湖量产—南山总部”的闭环。国家八部门的通勤方案，把”东莞至深圳宝安””东莞至深圳龙岗”列为骨干廊道。</p>
+<p><img src="https://blogphoto.planetgis.cn/PicGo/2026-12-18-5484293f0b9c2451eb6663a2690af0c7-sz_1452296.png" alt="东莞"></p>
+<p>当跨城通勤比跨镇还快，”夹在中间”就从地理劣势变成了区位红利。</p>
+<p>广深是抽水机，但也是发动机。它们把东莞的制造能力嵌进全球产业链，把技术、订单、资本顺着轨道往东莞灌。一座城市最值钱的，从来不是它自己有多中心，而是它在产业链上是不是不可替代。</p>
+<p>东莞生产全球1&#x2F;5的智能手机、85%的潮玩、1&#x2F;4的动漫衍生品。这不是”夹缝求生”，这是卡位——卡在广深给不了、也绕不开的位置上。</p>
+<h1 id="四、未来会更好还是更坏？答案是”分化”"><a href="#四、未来会更好还是更坏？答案是”分化”" class="headerlink" title="四、未来会更好还是更坏？答案是”分化”"></a>四、未来会更好还是更坏？答案是”分化”</h1><p>绕回标题。东莞未来会变好还是变坏？两个都不对。更准确的词是：<strong>分化</strong>。</p>
+<p>东莞不会整体起飞，也不会整体沉没。它会裂成两个东莞：</p>
+<p><img src="https://blogphoto.planetgis.cn/PicGo/2026-12-18-1c9014d7d1cd2430eb30cbb2bd300b43-sz_582548.jpeg" alt="东莞"></p>
+<p>一个向上。松山湖、滨海湾、南城、长安——有产业、有就业、有轨道、有真实通勤的板块。这里的房子跌得少、租金稳、空置周期短（松山湖一房一厅空置期只有9.2天）。它们是东莞接入广深产业链的插头，会越来越值钱。</p>
+<p>一个向下。水乡新城、部分纯睡城镇的远郊——去化周期长达72个月，没有产业支撑，只靠外溢预期堆起来的价格。这一批房子，还会继续阴跌，8万套挂牌里的大部分，都在这里。</p>
+<h1 id="结语"><a href="#结语" class="headerlink" title="结语"></a>结语</h1><p>它不会变成深圳，也不需要变成深圳。它要做的，是把”制造”这两个字，从廉价的代名词，变成稀缺的竞争力。</p>
+<p>而对普通人来说：<strong>在东莞，别赌房价，赌产业；别买预期，买通勤。选对镇，比选对城市更重要。</strong></p>
+
+<div class="wx-follow-card" style="--wx-accent:#07C160">
+  <div class="wx-follow-card__text">
+    <span class="wx-follow-card__badge"><i></i>WECHAT OFFICIAL ACCOUNT</span>
+    <div class="wx-follow-card__title">那山那海那座城<small>公众号</small></div>
+    <p class="wx-follow-card__desc">每周更新地理与 AI 交叉领域的深度长文——用地图讲清世界正在发生的变化。扫码关注，第一时间收到新文章。</p>
+    <div class="wx-follow-card__meta"><span class="wx-follow-card__chip">已更新 <b>296</b> 篇</span><span class="wx-follow-card__chip">地理 · GIS · AI</span><span class="wx-follow-card__chip">每周至少 1 更</span></div>
+  </div>
+  <div class="wx-follow-card__qr">
+    <div class="wx-follow-card__qrbox" role="button" tabindex="0" aria-label="点击放大二维码">
+      <img src="/img/wechat-qrcode.jpg" alt="公众号二维码">
+    </div>
+    <div class="wx-follow-card__cap">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 7V5a2 2 0 0 1 2-2h2M17 3h2a2 2 0 0 1 2 2v2M21 17v2a2 2 0 0 1-2 2h-2M7 21H5a2 2 0 0 1-2-2v-2"/><path d="M7 12h10"/></svg>
+      微信扫一扫
+    </div>
+  </div>
+</div>]]></content>
+      <categories>
+        <category>地理科普</category>
+      </categories>
+      <tags>
+        <tag>博客</tag>
+        <tag>地理科普</tag>
+        <tag>城市</tag>
+        <tag>东莞</tag>
       </tags>
   </entry>
 </search>
